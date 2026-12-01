@@ -1,5 +1,5 @@
-<!-- pg-frota:inicio v29 -->
-## Regras da Paris Group (frota v29)
+<!-- pg-frota:inicio v31 -->
+## Regras da Paris Group (frota v31)
 
 Bloco gerado por `pg-devkit regras` de `packages/baseline/regras-frota.md`. Toda IA segue este bloco. Edite a fonte. As regras mais específicas do produto prevalecem.
 
@@ -42,7 +42,7 @@ Bloco gerado por `pg-devkit regras` de `packages/baseline/regras-frota.md`. Toda
 - Nunca faça sozinho o que não se desfaz: re-parear ou deslogar WhatsApp, envio em massa, verba, apagar dados, trocar chave, env ou DNS, afrouxar um gate ou mudar `donos:`. Avise o dono por uma issue na caixa, sem esperar resposta: `pg-devkit caixa abrir "<o que foi>"` mostra o comando pronto, sem duplicar e com os donos marcados. Pule a tarefa e siga. Nunca acorde ninguém.
 
 ### Atualização e máquina (regras 5 e 7)
-- Atualizações de versão são do zelador. O Dependabot pode abrir PR para alerta de segurança npm com `open-pull-requests-limit: 0`. Nunca rode `npm install` para atualizar pacotes na sessão.
+- Atualizações de versão, também a segurança de terceiros, são do zelador. Dependabot só com `open-pull-requests-limit: 0` (alerta npm). Nunca rode `npm install` para atualizar na sessão.
 - A sessão nunca altera arquivo gerenciado que está no git (worktree, VPS, repo de outro dono). Só lê e avisa numa linha.
 - `estado: congelado` e `congelados:` travam atualizações. Segurança sempre passa.
 
