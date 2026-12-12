@@ -16,4 +16,8 @@ node_modules/
 .pgdk/session-brief.md
 .pgdk/session-brief-*.md
 .pgdk/briefs/
+report/*/
+report/graphify-summary.json
+!report/baseline/
+.claude/session-context-gf.json
 # <<< pg-devkit managed <<<
