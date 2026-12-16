@@ -5,7 +5,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "$HOME/.pgdk/hooks/tn-session-token-capture.sh"
+            "command": "\"$HOME/.pgdk/hooks/tn-session-token-capture.sh\""
           }
         ]
       }

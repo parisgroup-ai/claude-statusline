@@ -1,14 +1,14 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-11-20T14:17:31.732Z",
+  "generated_at": "2026-12-12T02:04:58.598Z",
   "sources": {
     "pg-baseline": {
-      "version": "0.273.1",
-      "tarball_sha256": "41fa3f9c7919b864bc94a5641e435bff34c92088bf48d86e20dfce731428a2f0"
+      "version": "1.4.0",
+      "tarball_sha256": "eeca03050ae44e58a05a62c46e692f2c87e33013b63bd30cb6d390eb0157d4e6"
     }
   },
   "view": {
-    "assets_hash": "sha256:25d55a54f12f6cd33b947a159c0a7c943415798a671c353314b7876f56d340af",
+    "assets_hash": "sha256:05706ccde07c95423ce45c808a6b0c6ff4d703bbfcaaf38433e7bfe819fa8987",
     "asset_count": {
       "skills": 37,
       "commands": 6,
